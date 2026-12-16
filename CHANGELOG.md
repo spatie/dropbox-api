@@ -2,11 +2,22 @@
 
 All notable changes to `dropbox-api` will be documented in this file
 
+## 1.26.0 - 2026-12-16
+
+### What changed
+
+* Add Guzzle 8 support while retaining Guzzle 7 support, by @Gummibeer (Tom Herrmann) in https://github.com/spatie/dropbox-api/pull/162.
+* Require Guzzle 7.16.3 or later in the 7.x series, or Guzzle 8.5.2 or later in the 8.x series (`^7.16.3|^8.5.2`). Earlier versions are no longer supported.
+* Replace `graham-campbell/guzzle-factory` with native Guzzle middleware, preserving the existing retry behavior, exponential backoff, and error summaries.
+* Test both supported Guzzle major versions in CI.
+
+**Full changelog**: https://github.com/spatie/dropbox-api/compare/1.25.0...1.26.0
+
 ## 1.25.0 - 2026-07-26
 
 ### What's Changed
 
-* Bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/spatie/dropbox-api/pull/158
+* Bump actions/checkout from 4 to 7 by @dependabot\[bot\] in https://github.com/spatie/dropbox-api/pull/158
 * Fix infinite loop in uploadChunked() when the transport never reads past the end of the stream by @geisi in https://github.com/spatie/dropbox-api/pull/160
 
 ### New Contributors
@@ -19,9 +30,9 @@ All notable changes to `dropbox-api` will be documented in this file
 
 ### What's Changed
 
-* Bump ramsey/composer-install from 3 to 4 by @dependabot[bot] in https://github.com/spatie/dropbox-api/pull/154
-* Bump dependabot/fetch-metadata from 2.5.0 to 3.0.0 by @dependabot[bot] in https://github.com/spatie/dropbox-api/pull/155
-* Bump dependabot/fetch-metadata from 3.0.0 to 3.1.0 by @dependabot[bot] in https://github.com/spatie/dropbox-api/pull/156
+* Bump ramsey/composer-install from 3 to 4 by @dependabot\[bot\] in https://github.com/spatie/dropbox-api/pull/154
+* Bump dependabot/fetch-metadata from 2.5.0 to 3.0.0 by @dependabot\[bot\] in https://github.com/spatie/dropbox-api/pull/155
+* Bump dependabot/fetch-metadata from 3.0.0 to 3.1.0 by @dependabot\[bot\] in https://github.com/spatie/dropbox-api/pull/156
 * Allow starting upload sessions with empty content by @meistertigran in https://github.com/spatie/dropbox-api/pull/157
 
 ### New Contributors
